@@ -199,3 +199,6 @@ dagger.db
 long_run_status.json
 long_run/
 screenshots/run_long_*
+
+# live game-loop console frame — rewritten every cycle by game_bridge.py (aipp-bridge.service); tracked copy churned the tree every tick (unblock 2026-11-29)
+play_frames/console.png
